@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-warm-bg: #FAFAF9;
+  --color-card: #FFFFFF;
+  --color-ink: #111827;
+  --color-indigo-brand: #3730A3;
+  --color-lavender-soft: #EDE9FE;
+  --color-stone-border: #E7E5E4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAFAF9;
+    color: #111827;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: #FAFAF9;
+    color: #111827;
+  }
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.animate-subtle-pulse {
+  animation: subtlePulse 1.6s ease-in-out infinite;
+}
